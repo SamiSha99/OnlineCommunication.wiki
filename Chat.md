@@ -40,7 +40,7 @@ You can color your text! Here's the most essential ones:
 
 *See: [[Dynamic Strings#Colors]].*
 
-Using [[Dynamic Strings|dynamic variables]] which causes parts of the text to use the colors are set in the user's own settings, when those are changed in the config menu, those text will consider the new color type. 
+Using [[dynamic variables|Dynamic Strings]] which causes parts of the text to use the colors are set in the user's own settings, when those are changed in the config menu, those text will consider the new color type. 
 
 >[!NOTE]
 >It is highly recommend to use these when adding mod support as they can highlight content more clearly that is completely personalized based on the user's own set up, while being much easier to manage than using the coloring tags mentioned above.
