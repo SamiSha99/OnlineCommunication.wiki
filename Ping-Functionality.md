@@ -1,4 +1,4 @@
-[[Ping|Pings]] on the surface are quite simple but sometimes they need to be adjusted depending on their type, how they look or if they should even be considered as a target. 
+A [[Pings|Ping]] on the surface are quite simple but sometimes they need to be adjusted depending on their type, how they look or if they should even be considered as a target. 
 # Why?
 
 Because not all pings are the same, for example when you ping an NPC you ping their location but when you ping a `StaticMeshActor` it is way better to use the "hit location" (where ping collided with this mesh), rather than the location of that `StaticMeshActor` we pinged.
