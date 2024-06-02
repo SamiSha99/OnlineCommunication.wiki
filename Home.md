@@ -15,7 +15,7 @@ Afterwards set the key equal to the class file you want to add Ping support to, 
 SS_MyAwesomeActor = [owner] wants to do something with @{~OC|My TOTALLY AWESOME Actor}!
 ```
 
-For formats see [[Chat]] for [[Chat#coloring|coloring]] and [[Chat#icons|icons]].
+For formats see [[Chat]] for [coloring](https://github.com/SamiSha99/OnlineCommunication/wiki/Chat#coloring) and [icons](https://github.com/SamiSha99/OnlineCommunication/wiki/Chat#icons).
 
 To adjust the rules of how pings get implemented for each actor make a file called `pings_options.int` and these sections:
 * This assumes that this actor is a mesh and will use hit location instead the current actor's center location.
