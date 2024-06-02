@@ -1,4 +1,4 @@
-You can load content using a package path, this is useful for more different things, currently the only two supported loads are for [[Custom Notification Sounds]] and (Custom Icons)[https://github.com/SamiSha99/OnlineCommunication/wiki/Chat#loading-icons-by-package-path].
+You can load content using a package path, this is useful for more different things, currently the only two supported loads are for [[Custom Notification Sounds]] and [Custom Icons](https://github.com/SamiSha99/OnlineCommunication/wiki/Chat#loading-icons-by-package-path).
 # Understanding AlwaysLoaded
 
 AlwaysLoaded is a curse but also a blessing, you see A Hat in Time is a very big game and has a lot of content, but most of the content being always ready is bad for the memory and would cause the game to take more time to load, instead the game loads content when its necessary.
