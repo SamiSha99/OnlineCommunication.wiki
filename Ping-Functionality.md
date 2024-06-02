@@ -37,8 +37,11 @@ Hat_FireLightingStrike = Hat_FireLightingStrike
 ```
 
 You can also ignore just some components of the class, this type of options is very recommended if you have characters with large colliders which is pretty prominent with `NPCs` who speak when you get close.
+
 **Format:**
-`YourClass = YourClass->Component0
+
+`YourClass = YourClass->Component0`
+
 `YourClass = YourClass->Component0,Component1,Component2` (etcetera)
 
 ```
