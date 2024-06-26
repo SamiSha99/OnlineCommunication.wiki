@@ -1,4 +1,7 @@
 This wiki is going to explain how this mod works but since I know that some people want to straight up go to the Modding support please read [[Chat]] and [[Ping]].
+
+For translating into other languages or overriding localization text, see [[Translation Support]]
+
 # tl;dr
 
 In the localization folder of your mod make `pings.int` add section which is named after one of the following (they are also checked in this order by the system if valid):
