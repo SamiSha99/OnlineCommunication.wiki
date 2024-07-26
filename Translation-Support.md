@@ -33,7 +33,7 @@ When it comes to other languages, they are represented by a different code name:
 | Language Name | Language Code |
 | ------------- | ------------- |
 | English       | `INT`          |
-| Deutsch       | `DEU`          |
+| German        | `DEU`          |
 | Spanish       | `ESN`          |
 | French        | `FRA`          |
 | Italian       | `ITA`          |
