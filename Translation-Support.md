@@ -15,11 +15,11 @@ Example:
 
 First line is a successful localization, second line is a failed one, Localization Error can be read as follows: 
 ```
-?LANGUAGE_CODE?FILE?SECTION?KEY? 
+?LANGUAGE_CODE?FILE.SECTION.KEY? 
 
 // or rarely
 
-?LANGUAGE_CODE?PATH_TO/FILE?SECTION?KEY?
+?LANGUAGE_CODE?PATH_TO/FILE.SECTION.KEY?
 ```
 Doing so, will help place the localization key in the correct place without going through a lot of hassle.
 
