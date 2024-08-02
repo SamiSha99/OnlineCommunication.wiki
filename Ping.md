@@ -3,7 +3,7 @@ Focuses on pinging point of interest and communicate that to others. Pings are v
 Want to beat bad guys? Collect a time piece? Go somewhere? Grab a beach ball? The possibilities are endless, by default a huge majority of the content is localized in the sense that the one who is pinging ***want*** to do such task, but sometimes ***not*** always the case, for example Hazards aren't something to ***want*** but to ***warn*** so pings are the ***instigator's desire***, how people react to is up to them, but what people know is what the pinger wants to do.
 # Making a Ping
 
-To make a ping simple make the following file called `pings.int` inside a folder path of `Localization\INT` where `INT` is also the language support of this, see [[Translation Support]].
+Create `pings.int` inside a folder path of `Localization\INT` where `INT` is also the language support of this, see [[Translation Support]].
 
 Inside it you need to add the key of a class Actor you want to localize, without a key there's no localization. Say in this example we have an actor called `SS_MyAwesomeActor` then it would look like this:
 ```
