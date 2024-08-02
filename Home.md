@@ -59,8 +59,3 @@ SS_MyAwesomeActor_ChildOfAwesomeness = none
 [DontAttach]
 SS_MyAwesomeActor_ChildOfAwesomeness = none
 ```
-# Advanced
-
-For advanced content which will be provided here at some point, please be patient until this gets provided.
-
-***to-do*** 
