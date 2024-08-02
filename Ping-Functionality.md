@@ -59,6 +59,21 @@ Usually this is mostly done for official Actors in the game, but if you are maki
 [DontAttach]
 Hat_Platform_Base = Hat_Platform_Base
 ```
+## Strict Map Context
+
+Any map name defined under this section will cause pings to only be inputted in the chat if such thing exist on your end. This is used for space ships where each space ship is personalized based on the player's mods, mostly the players playables scattered around.
+
+```
+[StrictMapContext]
+hub_spaceship = hub_spaceship
+; Some Hub Swapper maps
+hubexmap_mcu8_spaceshipex = hubexmap_mcu8_spaceshipex
+hubexmap_SpookySpaceship = hubexmap_SpookySpaceship
+hubexmap_CamSystem = hubexmap_CamSystem
+hubexmap_HolidayHub = hubexmap_HolidayHub
+hubexmap_ballparadise_public = hubexmap_ballparadise_public
+```
+
 # Setting Keys to None
 
 You only do this if you have a child that is being affected by an already defined parent key in any of the lists, the rule as follows:
