@@ -13,7 +13,7 @@ Normally this is not necessary to support but if you are a Modder using custom c
 > \>>> **DO NOT TRANSLATE THIS FILE** <<<
 > Make sure to keep it as `pings_options.int` format and nothing else.
 
-Create a localization file called `pings_option.int`, this file has 3 types of checks that you can alternate, you do not need to specify the section but the key needs to be underneath it if you want to modify how it behaves.
+Create a localization file called `pings_option.int`, this file can have many different types of checks that you can alternate (listed down below), you do not need to specify the section but the key needs to be underneath it if you want to modify how it behaves.
 ## Mesh
 
 Any classes defined under this section will be considered as a **Mesh** and instead will use the "Hit Location" instead of the location of the target that was pinged. This is recommended for terrains, large (usually super flat like planes) objects, 
