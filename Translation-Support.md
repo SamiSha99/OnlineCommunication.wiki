@@ -5,7 +5,7 @@ Localization in A Hat in Time is handled very well, when you load the game, all 
 
 # Pro Tip
 
-Enable Debug Mode will print the Localization string into the chat for you locally (no one can see it), either go to Config Menu Expanded Config Menu and go to the Help by clicking the `[?]` icon and then checkmark `Toggle Debuggin`
+Enable Debug Mode will print the Localization string into the chat for you locally (no one can see it), either go to Config Menu Expanded Config Menu and go to the Help by clicking the `[?]` icon and then checkmark `Toggle Debugging`
 
 This will be helpful in localizing faster, as it prints the string pathway of what the mod was trying to get the localize for.
 
