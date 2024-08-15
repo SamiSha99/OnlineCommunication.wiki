@@ -13,7 +13,7 @@ Example:
 
 ![](https://i.imgur.com/zFITUdZ.png)
 
-First line is a successful localization, second line is a failed one, Localization Error can be read as follows: 
+The former line is a failed localization while the latter line is a successful localization. Localization Error can be read as follows: 
 ```
 ?LANGUAGE_CODE?FILE.SECTION.KEY? 
 
