@@ -17,3 +17,4 @@ SoundCue'SSExamplePath.ExampleSound'
 ```
 
 Small note: You can use Copy/Paste (Ctrl + C/V) inside the input box.
+Another small note: Both examples are working links, try them out!
