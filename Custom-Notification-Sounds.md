@@ -9,8 +9,11 @@ In the Config Menu under the Pings page, set Notification Sound to "Custom Sound
 The path can have the class specifier, either option should work.
 
 ```
-SoundCue'SSExamplePath.ExampleSound'
 SSExamplePath.ExampleSound
+```
+or
+```
+SoundCue'SSExamplePath.ExampleSound'
 ```
 
 Small note: You can use Copy/Paste (Ctrl + C/V) inside the input box.
