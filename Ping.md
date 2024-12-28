@@ -84,6 +84,7 @@ In mods, this ID shifts a lot, sometimes it might change entirely but after bein
 
 Setting a localization key such as the following:
 ```
+[my_map_file_name]
 my_key = [DISABLED]
 ```
 
