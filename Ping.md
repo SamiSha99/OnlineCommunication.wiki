@@ -80,3 +80,11 @@ If not, it will check the class key, which hopefully its specified.
 
 In mods, this ID shifts a lot, sometimes it might change entirely but after being cooked, this ID number remains the same and it never changes in any circumstances.
 
+# [DISABLED]
+
+Setting a localization key such as the following:
+```
+my_key = [DISABLED]
+```
+
+Will avoid this key from being printed into the chat, this is useful when are faced with things that doesn't make sense to be written or used differently in the following map, I heavily discourage using this in `[default]` section though!
