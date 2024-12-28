@@ -80,7 +80,7 @@ If not, it will check the class key, which hopefully its specified.
 
 In mods, this ID shifts a lot, sometimes it might change entirely but after being cooked, this ID number remains the same and it never changes in any circumstances.
 
-# [DISABLED]
+# [DISABLED] Argument
 
 Setting a localization key such as the following:
 ```
