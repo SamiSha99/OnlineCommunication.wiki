@@ -2,15 +2,17 @@ This wiki is going to explain how this mod works but since I know that some peop
 
 For translating into other languages or overriding localization text, see [[Translation Support]]
 
+No idea how Localizations work in A Hat in Time? See [Language Packs](https://ahatintime.wiki.gg/wiki/Language_Pack) on the Hat Wiki.
+
 # tl;dr
 
-In the localization folder of your mod make `pings.int` add section which is named after one of the following (they are also checked in this order by the system if valid):
+In your mod folder create a folder called `Localization`, inside it create another folder called `INT`, in the INT folder create a file named `pings.int` then add a section which is named after one of the following (they are also checked in this order by the system if valid):
 * A deathwish passive contract class
 * A deathwish contract class
 * `MapName_ActID`
 * `MapName`
 * `default`
-If its not tied to any of these, just add `default`.
+No idea which one to use for now? Just use `default`.
 Afterwards set the key equal to the class file you want to add Ping support to, e.g. if the class is called `SS_MyAwesomeActor` then it should look something like this:
 
 ```
